@@ -7,7 +7,7 @@
 [PDI Community Wiki](https://pentaho-public.atlassian.net/wiki/spaces/COM/overview)  
 [PDI Community Documentation Wiki](https://pentaho-public.atlassian.net/wiki/spaces/EAI/overview)  
 [PDI Agile BI Perspective](https://pentaho-public.atlassian.net/wiki/spaces/AGILEBI/overview)  
-
+[PDI Components matrix](https://help.hitachivantara.com/Documentation/Pentaho/Data_Integration_and_Analytics/9.5/Setup/Components_Reference)  
 ## Modern Adaptation
 [Hiromuhota webspoon](https://github.com/HiromuHota/pentaho-kettle)  
 
