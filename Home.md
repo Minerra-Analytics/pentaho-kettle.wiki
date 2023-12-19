@@ -1,0 +1,13 @@
+# Pentaho Data Integration (Kettle) Related links
+
+## Reference
+[PDI github](https://github.com/pentaho/pentaho-kettle)  
+[PDI Docker container deployment](https://help.hitachivantara.com/Documentation/Pentaho/Data_Integration_and_Analytics/9.5/Setup/Docker_container_deployment_of_Pentaho)  
+[PDI JDBC drivers Reference](https://help.hitachivantara.com/Documentation/Pentaho/Data_Integration_and_Analytics/9.5/Setup/JDBC_drivers_reference)  
+[PDI Community Wiki](https://pentaho-public.atlassian.net/wiki/spaces/COM/overview)  
+[PDI Community Documentation Wiki](https://pentaho-public.atlassian.net/wiki/spaces/EAI/overview)  
+[PDI Agile BI Perspective](https://pentaho-public.atlassian.net/wiki/spaces/AGILEBI/overview)  
+
+## Modern Adaptation
+[Hiromuhota webspoon](https://github.com/HiromuHota/pentaho-kettle)  
+
