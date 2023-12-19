@@ -1,6 +1,7 @@
 # Pentaho Data Integration (Kettle) Related links
 
 ## Reference
+[PDI Official Page](https://help.hitachivantara.com/Documentation/Pentaho/Data_Integration_and_Analytics/9.0)  
 [PDI github](https://github.com/pentaho/pentaho-kettle)  
 [PDI Docker container deployment](https://help.hitachivantara.com/Documentation/Pentaho/Data_Integration_and_Analytics/9.5/Setup/Docker_container_deployment_of_Pentaho)  
 [PDI JDBC drivers Reference](https://help.hitachivantara.com/Documentation/Pentaho/Data_Integration_and_Analytics/9.5/Setup/JDBC_drivers_reference)  
