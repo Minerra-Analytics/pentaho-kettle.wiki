@@ -11,4 +11,4 @@
 [PDI Components matrix](https://help.hitachivantara.com/Documentation/Pentaho/Data_Integration_and_Analytics/9.5/Setup/Components_Reference)  
 ## Modern Adaptation
 [Hiromuhota webspoon](https://github.com/HiromuHota/pentaho-kettle)  
-
+[Hiromuhota PDI as a data service](https://github.com/HiromuHota/pdi-dataservice-server-plugin)
