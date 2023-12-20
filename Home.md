@@ -13,3 +13,13 @@
 ## Modern Adaptation
 [Hiromuhota webspoon](https://github.com/HiromuHota/pentaho-kettle)  
 [Hiromuhota PDI as a data service](https://github.com/HiromuHota/pdi-dataservice-server-plugin)
+
+## Docker images and github
+[docker-pentaho-di](https://github.com/aloysius-lim/docker-pentaho-di)
+
+## Blogs
+[Diethard Steiner](https://diethardsteiner.github.io/pdi/2016/04/21/PDI-Docker-Part-1.html)
+[github of docker](https://github.com/diethardsteiner/diethardsteiner.github.io/tree/master/sample-files/pdi/docker-pdi)
+
+
+
